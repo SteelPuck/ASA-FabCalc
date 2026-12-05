@@ -1,1 +1,1 @@
-ASA FabCalc v0.5.1 — Detailed triangle dimension placement. Upload index.html, sw.js, manifest.webmanifest, icon-192.png and icon-512.png to the existing repository root. Simple mode, calculator, history and update behavior retained. Detailed labels follow their edges, with an external angle fallback for tight geometry. No triangle area.
+ASA FabCalc v0.5.2 — Wider whole-inch/fraction separation and consistent bottom/right reading orientation. Upload index.html, sw.js, manifest.webmanifest, icon-192.png and icon-512.png to repository root. No calculation logic changes.

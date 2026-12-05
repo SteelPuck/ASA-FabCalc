@@ -12,11 +12,18 @@ with sync_playwright() as p:
             assert [d['id'] for d in data]==['run','rise','diagonal','angle']
             assert all(not any(word in d['text'] for word in ['Run','Rise','Diagonal','Angle']) for d in data)
             assert 'rotate(0 ' in data[0]['transform']
-            assert 'rotate(90 ' in data[1]['transform'] or 'rotate(-90 ' in data[1]['transform']
+            assert 'rotate(-90 ' in data[1]['transform']
             box=page.locator('#triangleDiagram').bounding_box()
             for d in data:
                 r=d['box']; assert r['left']>=box['x']-1 and r['right']<=box['x']+box['width']+1 and r['top']>=box['y']-1 and r['bottom']<=box['y']+box['height']+1,(run,rise,d)
             page.evaluate('flipDiagram()')
         if (run,rise)==(48,36):page.locator('#triangleDiagram').screenshot(path='/tmp/fabcalc-diagram.png')
+    for n in [1,3,5]:
+        assert page.evaluate('n=>{let v=13+n/16;return fmt(v).includes("\u2002") && parse(fmt(v))===v}',n)
+    page.evaluate('toggleDiagram()')
+    for _ in range(2):
+        assert 'rotate(-90 ' in page.locator('#triangleDiagram text').nth(1).get_attribute('transform')
+        page.evaluate('flipDiagram()')
+    print('PASS mixed-fraction separation, parsing and simple-mode rise orientation')
     print('PASS annotation orientations and viewport bounds for seven ratios in both directions')
     b.close()
