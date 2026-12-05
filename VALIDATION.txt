@@ -1,0 +1,10 @@
+ASA FabCalc v0.9.0 — validation record
+Executed against the packaged index.html using Chromium via Python Playwright.
+PASS test_calculations.py: dimensional arithmetic, metric, rounding, triangle transfers, division by zero, keypad clicks.
+PASS test_diagram_layout.py: fraction separation, parsing, orientation and viewport bounds for seven ratios in both directions.
+PASS test_history.py: timestamps, typed recall, editing, validation, deletion, legacy entries and clear history.
+PASS test_settings_clipboard.py: settings and reset, real-time solve, plain-text clipboard payloads and fallback (simulated clipboard/storage).
+PASS test_triangle.py: diagram modes, flip, history recall, known values, transfer and extreme ratios.
+PASS test_validation.py: 22,071 deterministic assertions across fractional rounding/formatting, dimensional arithmetic, metric parsing, all six triangle combinations, invalid input and sequential precision.
+PASS JavaScript syntax checks for inline scripts and sw.js.
+Limitations: no physical iOS/Android testing or end-to-end hosted service worker testing in this run. Tests are not exhaustive proof of accuracy; verify fabrication-critical dimensions independently. No Easter eggs included. Release candidate, not yet production sign-off.
