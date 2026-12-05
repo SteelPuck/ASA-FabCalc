@@ -8,3 +8,5 @@ PASS test_triangle.py: diagram modes, flip, history recall, known values, transf
 PASS test_validation.py: 22,071 deterministic assertions across fractional rounding/formatting, dimensional arithmetic, metric parsing, all six triangle combinations, invalid input and sequential precision.
 PASS JavaScript syntax checks for inline scripts and sw.js.
 Limitations: no physical iOS/Android testing or end-to-end hosted service worker testing in this run. Tests are not exhaustive proof of accuracy; verify fabrication-critical dimensions independently. No Easter eggs included. Release candidate, not yet production sign-off.
+
+Version 0.9.1: all six prior scripts rerun successfully, plus nine operator-switch and chaining scenarios in test_operator_switch.py. Physical mobile verification pending.
