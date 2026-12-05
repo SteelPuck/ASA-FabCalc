@@ -18,5 +18,5 @@ with sync_playwright() as p:
   page.locator('#eggClose').click()
  print('PASS six taps and reversible theme')
  mark=page.locator('.brandMark').bounding_box();page.mouse.move(mark['x']+mark['width']/2,mark['y']+mark['height']/2);page.mouse.down();page.wait_for_timeout(5100);page.mouse.up();assert page.locator('#eggTitle').inner_text()=='Advanced Construction Settings';page.locator('#eggClose').click();print('PASS long press')
- page.evaluate('()=>{Math.random=()=>0;clearAll();i="12";op("/");i="0";equal()}');page.wait_for_timeout(100);assert page.locator('#msg').inner_text()=='Cannot divide by zero';assert page.locator('#eggHumor').is_visible();page.evaluate('clearAll()');page.wait_for_timeout(100);assert not page.locator('#eggHumor').is_visible();print('PASS humor preserves error and clears')
+ page.evaluate('()=>{Math.random=()=>0.9999;clearAll();i="12";op("/");i="0";equal()}');page.wait_for_timeout(100);assert page.locator('#msg').inner_text()=='Cannot divide by zero';assert page.locator('#eggHumor').is_visible();page.evaluate('clearAll()');page.wait_for_timeout(100);assert not page.locator('#eggHumor').is_visible();print('PASS humor preserves error and clears')
  b.close()

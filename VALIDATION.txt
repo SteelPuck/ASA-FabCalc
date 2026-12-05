@@ -1,17 +1,5 @@
-ASA FabCalc v1.0.0 — Production validation record
-
-User reported successful v0.9.1 operator-switch testing and prior v0.9.0 testing except for that corrected issue. The first production release changes version identifiers and About release notes only.
-
-Rerun against the v1.0.0 index.html using Chromium via Python Playwright:
-PASS test_calculations.py — arithmetic, metric, rounding, triangle transfers, invalid operations, keypad clicks.
-PASS test_diagram_layout.py — fraction separation, orientation and viewport bounds for seven ratios in both directions.
-PASS test_history.py — typed recall, editing, validation, timestamps, deletion and legacy records.
-PASS test_operator_switch.py — nine operator-switch and chaining scenarios.
-PASS test_settings_clipboard.py — settings, real-time solve, plain-text payloads and fallback (simulated clipboard/storage).
-PASS test_triangle.py — diagram modes, flip, history recall, known values, transfers and extreme ratios.
-PASS test_validation.py — 22,071 deterministic mathematical assertions.
-PASS JavaScript syntax checks for inline scripts and service worker.
-
-Limitations: physical mobile testing and hosted PWA update/offline verification of this exact release have not yet been performed. Tests are not exhaustive proof of accuracy. No Easter eggs included. Verify fabrication-critical dimensions independently.
-
-Version 1.0.1: all seven prior scripts rerun successfully, including 22,071 deterministic assertions. Additional browser tests passed for optional visual interactions, theme restoration, and preservation of actual error text and numerical results. Physical mobile gesture, live update and offline tests remain pending.
+ASA FabCalc v1.1.0 — validation
+Base: v1.0.1. Added equal spacing tab and removed random gate on existing qualifying humorous errors. Existing calculation engine unchanged.
+All nine Python Playwright regression scripts passed using Chromium, including 22,071 deterministic mathematical assertions and 496 spacing assertions, plus spacing UI tests at 390 x 844 mobile viewport. Existing Easter egg test forces Math.random to 0.9999 and verifies humor still appears alongside the actual error.
+Spacing model: equal clear gaps at both ends and between equal-width pieces. Maximum gap mode selects minimum count; fixed count mode calculates gap. Width zero is supported for center marks. Positions are measured from left end. Values are computed at internal precision and displayed using app rounding preferences; independently verify fabrication-critical dimensions and actual gaps. Maximum 10,000 pieces; diagram simplified above 100 pieces. No native keypad integration for spacing inputs in this release.
+Not tested: physical iOS/Android, actual clipboard permissions, hosted service worker update and offline restart for this release.
