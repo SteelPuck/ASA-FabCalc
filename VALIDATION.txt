@@ -1,5 +1,5 @@
-ASA FabCalc v1.1.0 — validation
-Base: v1.0.1. Added equal spacing tab and removed random gate on existing qualifying humorous errors. Existing calculation engine unchanged.
-All nine Python Playwright regression scripts passed using Chromium, including 22,071 deterministic mathematical assertions and 496 spacing assertions, plus spacing UI tests at 390 x 844 mobile viewport. Existing Easter egg test forces Math.random to 0.9999 and verifies humor still appears alongside the actual error.
-Spacing model: equal clear gaps at both ends and between equal-width pieces. Maximum gap mode selects minimum count; fixed count mode calculates gap. Width zero is supported for center marks. Positions are measured from left end. Values are computed at internal precision and displayed using app rounding preferences; independently verify fabrication-critical dimensions and actual gaps. Maximum 10,000 pieces; diagram simplified above 100 pieces. No native keypad integration for spacing inputs in this release.
-Not tested: physical iOS/Android, actual clipboard permissions, hosted service worker update and offline restart for this release.
+ASA FabCalc v1.1.1 — validation
+Base: v1.1.0. Spacing input now includes a collapsible keypad with feet, inches, common fractions (1/16 increments), metric units, count mode, replacement on first entry, previous/next and done controls. Desktop text entry remains available. Existing calculation engine unchanged.
+All ten Python Playwright regression scripts passed in Chromium, including 22,071 deterministic mathematical assertions, 496 spacing assertions and new mobile viewport keypad interaction tests (390 x 844).
+The keypad is inline below the spacing fields, not a fixed overlay. Selecting an input unit does not convert its existing value; the next keypad entry replaces it in the selected unit. Touch keyboard suppression uses inputmode=none; physical iOS and Android behavior, scrolling, actual clipboard permissions, hosted service worker updates and offline restart have not been tested for this release.
+Verify fabrication-critical dimensions independently, including actual clear gaps before rounding.
