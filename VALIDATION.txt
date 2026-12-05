@@ -1,5 +1,2 @@
-ASA FabCalc v1.1.1 — validation
-Base: v1.1.0. Spacing input now includes a collapsible keypad with feet, inches, common fractions (1/16 increments), metric units, count mode, replacement on first entry, previous/next and done controls. Desktop text entry remains available. Existing calculation engine unchanged.
-All ten Python Playwright regression scripts passed in Chromium, including 22,071 deterministic mathematical assertions, 496 spacing assertions and new mobile viewport keypad interaction tests (390 x 844).
-The keypad is inline below the spacing fields, not a fixed overlay. Selecting an input unit does not convert its existing value; the next keypad entry replaces it in the selected unit. Touch keyboard suppression uses inputmode=none; physical iOS and Android behavior, scrolling, actual clipboard permissions, hosted service worker updates and offline restart have not been tested for this release.
-Verify fabrication-critical dimensions independently, including actual clear gaps before rounding.
+ASA FabCalc v1.2.0 — validation
+All eleven Playwright/Chromium test scripts passed on the packaged HTML source, including 22,071 existing deterministic assertions, 496 spacing assertions, 21 weight formula/validation assertions, and UI checks for the shared keypad, weight list and navigation. Existing tests were adjusted only to open Spacing through Tools. Physical iOS/Android, clipboard permissions, saved list persistence after restart and live PWA update/offline testing remain pending. Full nominal shape data coverage is not included; see README.
