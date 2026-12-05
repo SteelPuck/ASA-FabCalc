@@ -1,12 +1,15 @@
-ASA FabCalc v0.9.0 — validation record
-Executed against the packaged index.html using Chromium via Python Playwright.
-PASS test_calculations.py: dimensional arithmetic, metric, rounding, triangle transfers, division by zero, keypad clicks.
-PASS test_diagram_layout.py: fraction separation, parsing, orientation and viewport bounds for seven ratios in both directions.
-PASS test_history.py: timestamps, typed recall, editing, validation, deletion, legacy entries and clear history.
-PASS test_settings_clipboard.py: settings and reset, real-time solve, plain-text clipboard payloads and fallback (simulated clipboard/storage).
-PASS test_triangle.py: diagram modes, flip, history recall, known values, transfer and extreme ratios.
-PASS test_validation.py: 22,071 deterministic assertions across fractional rounding/formatting, dimensional arithmetic, metric parsing, all six triangle combinations, invalid input and sequential precision.
-PASS JavaScript syntax checks for inline scripts and sw.js.
-Limitations: no physical iOS/Android testing or end-to-end hosted service worker testing in this run. Tests are not exhaustive proof of accuracy; verify fabrication-critical dimensions independently. No Easter eggs included. Release candidate, not yet production sign-off.
+ASA FabCalc v1.0.0 — Production validation record
 
-Version 0.9.1: all six prior scripts rerun successfully, plus nine operator-switch and chaining scenarios in test_operator_switch.py. Physical mobile verification pending.
+User reported successful v0.9.1 operator-switch testing and prior v0.9.0 testing except for that corrected issue. The first production release changes version identifiers and About release notes only.
+
+Rerun against the v1.0.0 index.html using Chromium via Python Playwright:
+PASS test_calculations.py — arithmetic, metric, rounding, triangle transfers, invalid operations, keypad clicks.
+PASS test_diagram_layout.py — fraction separation, orientation and viewport bounds for seven ratios in both directions.
+PASS test_history.py — typed recall, editing, validation, timestamps, deletion and legacy records.
+PASS test_operator_switch.py — nine operator-switch and chaining scenarios.
+PASS test_settings_clipboard.py — settings, real-time solve, plain-text payloads and fallback (simulated clipboard/storage).
+PASS test_triangle.py — diagram modes, flip, history recall, known values, transfers and extreme ratios.
+PASS test_validation.py — 22,071 deterministic mathematical assertions.
+PASS JavaScript syntax checks for inline scripts and service worker.
+
+Limitations: physical mobile testing and hosted PWA update/offline verification of this exact release have not yet been performed. Tests are not exhaustive proof of accuracy. No Easter eggs included. Verify fabrication-critical dimensions independently.
