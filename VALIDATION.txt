@@ -13,3 +13,5 @@ PASS test_validation.py — 22,071 deterministic mathematical assertions.
 PASS JavaScript syntax checks for inline scripts and service worker.
 
 Limitations: physical mobile testing and hosted PWA update/offline verification of this exact release have not yet been performed. Tests are not exhaustive proof of accuracy. No Easter eggs included. Verify fabrication-critical dimensions independently.
+
+Version 1.0.1: all seven prior scripts rerun successfully, including 22,071 deterministic assertions. Additional browser tests passed for optional visual interactions, theme restoration, and preservation of actual error text and numerical results. Physical mobile gesture, live update and offline tests remain pending.
