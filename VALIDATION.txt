@@ -39,7 +39,8 @@ PASS real-time solve and plain-text triangle clipboard payload
 PASS calculator and history clipboard payloads
 PASS manual copy fallback
 --- test_shape_lookup.py
-PASS pipe schedules, HSS/shape lookup, filters, list and browser errors
+1501
+PASS all 1501 shape selections, pipe schedules, example weights, list and preserved length
 --- test_spacing.py
 496
 PASS mobile viewport controls and tab state
@@ -53,4 +54,4 @@ PASS 22071 deterministic assertions
 21
 PASS weight formulas, keypad, list, tools navigation
 
-Physical mobile, hosted update and offline tests pending.
+Tiered shape selection: all 1,501 original designations verified. Mobile device, live update and offline tests pending.
