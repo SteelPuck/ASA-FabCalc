@@ -1,7 +1,7 @@
-Version 1.2.3 validation (Chromium):
-PASS test_reference.py: eight reference categories, sample dimensions, diagrams and transfers.
-PASS test_calculations.py: existing arithmetic, rounding, metric, keypad and triangle transfers.
-PASS test_shape_lookup.py: all 1,501 existing shape selections, pipe schedules, weight and material list.
-Data extraction matched 1,501 existing designations against the source workbook by AISC label or EDI nomenclature.
-Other inherited regression tests not rerun in this release; prior results in VALIDATION-v122.txt.
-Physical-device diagram readability, live update and offline launch still require testing.
+ASA FabCalc v1.2.4 — reference readability
+Based on v1.2.3. Reference diagram only: responsive 320 x 260 viewBox, 17-unit semibold white labels (previously 12), larger cross sections, stronger strokes and revised leader positions. Version and cache ID updated. No data or arithmetic changes.
+PASS test_reference.py: eight categories, sample dimensions and transfers.
+PASS test_reference_readability.py: eight categories at 320, 390, 430 and 768 CSS px; label bounds and font size.
+PASS test_shape_lookup.py: all 1501 shape selections and weight/list checks.
+PASS test_weight.py: 21 weight assertions, keypad/list/navigation.
+Other inherited tests not rerun. Actual mobile readability, live update and offline behavior not tested in this release. AISC redistribution permission remains unconfirmed.
