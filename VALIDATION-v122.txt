@@ -1,0 +1,57 @@
+--- test_calculations.py
+PASS length times scalar
+PASS area
+PASS volume
+PASS ratio
+PASS length divide
+PASS negative
+PASS metric
+PASS mixed units
+PASS rounding cases
+PASS triangle transfer both directions
+PASS metric triangle and pitch conversion
+PASS division by zero
+PASS actual keypad and fraction clicks
+--- test_diagram_layout.py
+PASS mixed-fraction separation, parsing and simple-mode rise orientation
+PASS annotation orientations and viewport bounds for seven ratios in both directions
+--- test_easter_eggs.py
+PASS Jenny?
+PASS ★ GO STARS!
+PASS six taps and reversible theme
+PASS long press
+PASS humor preserves error and clears
+--- test_history.py
+PASS timestamps, typed recall, editing both operands and operation, validation, deletion, legacy entries, negative dimensions, clear history
+--- test_operator_switch.py
+PASS * to xd
+PASS xd to *
+PASS / to dd
+PASS dd to /
+PASS + to -
+PASS xd to xd
+PASS chain op('xd');key('f','3');op('*');key('i','2');equal()
+PASS chain op('*');key('i','0');op('+');key('f','2');equal()
+PASS chain op('xd');key('f','3');op('xd');key('f','2');equal()
+--- test_settings_clipboard.py
+PASS settings visibility, saved preference values and reset
+PASS real-time solve and plain-text triangle clipboard payload
+PASS calculator and history clipboard payloads
+PASS manual copy fallback
+--- test_shape_lookup.py
+1501
+PASS all 1501 shape selections, pipe schedules, example weights, list and preserved length
+--- test_spacing.py
+496
+PASS mobile viewport controls and tab state
+--- test_spacing_keypad.py
+PASS keypad entry, replacement, navigation, count, metric and collapse
+--- test_triangle.py
+PASS diagram modes, flip, history recall, known values, transfer, extreme ratios
+--- test_validation.py
+PASS 22071 deterministic assertions
+--- test_weight.py
+21
+PASS weight formulas, keypad, list, tools navigation
+
+Tiered shape selection: all 1,501 original designations verified. Mobile device, live update and offline tests pending.
