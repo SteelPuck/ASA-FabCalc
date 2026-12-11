@@ -1,4 +1,4 @@
-ASA FabCalc v1.2.4
+ASA FabCalc v1.3.0
 Upload index.html, sw.js, manifest.webmanifest and both icons to GitHub root after confirming redistribution rights.
 Shape lookup: factual designations and nominal weights extracted from user-supplied AISC Shapes Database v16.0 (W, C, MC, WT, L, HSS); no full workbook or section properties included. Source: https://www.aisc.org/aisc/publications/steel-construction-manual/shapes-database-v160/ . AISC describes database as available for public use; explicit redistribution permission not confirmed.
 Pipe: NPS 1/2 through 12, Schedule 40/80 nominal plain-end carbon steel weights and dimensions, source https://unitedpipe.com/products/steel-pipe/pipe-size-chart/ . Custom round tubing retained for other sizes. Nominal estimates only; verify actual weights independently for lifting/shipping.
@@ -6,4 +6,6 @@ Pipe: NPS 1/2 through 12, Schedule 40/80 nominal plain-end carbon steel weights 
 Version 1.2.2: cascading structural shape selectors, numeric sorting, valid dependent choices, preserve length and quantity. Pipe and solid material interfaces unchanged.
 Version 1.2.3: Structural Shape Reference tool with tiered selectors, published dimensions and schematic cross sections, decimal and rounded fractional equivalents, and transfer to Material weight. Reference data extracted from supplied AISC v16.0 workbook for the existing 1,501 shapes. Pipe uses existing schedule table. Redistribution permission remains unconfirmed. Diagrams are schematic, not to scale.
 
-Version 1.2.4: larger responsive reference schematics, larger high-contrast labels and revised dimension leaders. No reference data or weight logic changes.
+Version 1.3.0: larger responsive reference schematics, larger high-contrast labels and revised dimension leaders. No reference data or weight logic changes.
+
+v1.3.0: Tools > Stair geometry. Enter total finished rise, riser count (or user-specified maximum riser), and going or total run. Optional nosing projection. Results assume one straight uniform flight. Code reference and layout verification are deferred to subsequent releases. See VALIDATION-v130.txt.

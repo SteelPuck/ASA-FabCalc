@@ -1,4 +1,4 @@
-const VERSION='1.2.4';
+const VERSION='1.3.0';
 const PREFIX='asa-fabcalc:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
