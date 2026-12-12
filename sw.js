@@ -1,4 +1,4 @@
-const VERSION='1.3.3.2';
+const VERSION='1.3.4';
 const SCOPE=new URL(self.registration.scope);
 const PREFIX='asa-fabcalc:'+SCOPE.href+':';
 const CACHE=PREFIX+VERSION;
