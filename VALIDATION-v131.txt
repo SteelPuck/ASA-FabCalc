@@ -1,0 +1,7 @@
+v1.3.1 targeted validation
+PASS: 720 verification assertions; mobile-sized Chromium UI, keypad, comparison, invalid point handling, clear and navigation.
+PASS: 245 stair geometry assertions and UI regression.
+PASS: 496 spacing assertions and tab controls.
+PASS: service worker syntax.
+Other inherited tests not rerun. Physical mobile and hosted update/offline testing pending.
+AISC data redistribution permission remains unconfirmed.
