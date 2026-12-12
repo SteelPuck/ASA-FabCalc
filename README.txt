@@ -1,4 +1,4 @@
-ASA FabCalc v1.3.1
+ASA FabCalc v1.3.2
 Upload index.html, sw.js, manifest.webmanifest and both icons to GitHub root after confirming redistribution rights.
 Shape lookup: factual designations and nominal weights extracted from user-supplied AISC Shapes Database v16.0 (W, C, MC, WT, L, HSS); no full workbook or section properties included. Source: https://www.aisc.org/aisc/publications/steel-construction-manual/shapes-database-v160/ . AISC describes database as available for public use; explicit redistribution permission not confirmed.
 Pipe: NPS 1/2 through 12, Schedule 40/80 nominal plain-end carbon steel weights and dimensions, source https://unitedpipe.com/products/steel-pipe/pipe-size-chart/ . Custom round tubing retained for other sizes. Nominal estimates only; verify actual weights independently for lifting/shipping.
@@ -11,3 +11,5 @@ Version 1.3.1: larger responsive reference schematics, larger high-contrast labe
 v1.3.1: Tools > Stair geometry. Enter total finished rise, riser count (or user-specified maximum riser), and going or total run. Optional nosing projection. Results assume one straight uniform flight. Code reference and layout verification are deferred to subsequent releases. See VALIDATION-v130.txt.
 
 Stair verification: compare any two finished nosing points, view cumulative coordinates, optionally compare a measured distance. No acceptance tolerance or steel offsets assumed.
+
+v1.3.2: Tools > Fabrication QC. Working stair checklist, CNC/manual selection, four expandable stages, checked/issue/N/A statuses, independent inclined spacing, assembly diagonal and measured deviation calculators. No formal records or automatic acceptance tolerances. Working state resets on app reload; no change to existing Stair Geometry or Stair verification tools. New QC check inputs use ordinary text entry for this initial release.
