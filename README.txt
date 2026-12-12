@@ -15,3 +15,5 @@ Stair verification: compare any two finished nosing points, view cumulative coor
 v1.3.2: Tools > Fabrication QC. Working stair checklist, CNC/manual selection, four expandable stages, checked/issue/N/A statuses, independent inclined spacing, assembly diagonal and measured deviation calculators. No formal records or automatic acceptance tolerances. Working state resets on app reload; no change to existing Stair Geometry or Stair verification tools. New QC check inputs use ordinary text entry for this initial release.
 
 1.3.3: IBC reference preview; see VALIDATION-v133.txt.
+
+1.3.3.1: IBC diagram presentation only; arrowheads, rail top outlines, sloped and horizontal headroom clearance boundary.

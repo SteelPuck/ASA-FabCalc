@@ -1,0 +1,1 @@
+v1.3.3.1: test_code_reference.py, test_code_diagrams.py and test_qc.py passed; sw.js syntax passed. 18 arrowed dimension lines checked. Physical mobile visual review pending. IBC content unchanged and authoritative verification incomplete. AISC redistribution permission remains unconfirmed. Other inherited tests not rerun.
