@@ -36,3 +36,22 @@ pick('Fixed ladders','Cage dimensions');assert(text().includes('27–30 in'));as
 pick('Fixed ladders','Access gates');assert($('codeSource').href.endsWith('1926/1926.502'));select('OSHA1910');assert(text().includes('self-closing'));assert($('codeSource').href.endsWith('1910/1910.29'));
 select('IBC');assert(!$('codeEditionField').classList.hidden);assert.equal($('codeEdition').value,'2024');$('codeEdition').value='2021';run('codeRender()');assert(text().includes('Edition review pending'));select('OSHA1910');select('IBC');assert.equal($('codeEdition').value,'2021');
 console.log('PASS',count,'OSHA topics, source links, topic retention, edition visibility/restoration, IBC gating');
+
+select('ADA');assert($('codeEditionField').classList.hidden);assert.strictEqual($('codeEdition').value,'ada2010');
+let adaCount=0,diagramCount=0;
+for(const cat of $('codeCategory').options.map(o=>o.value)){
+ $('codeCategory').value=cat;run('codeOptions()');
+ for(const opt of $('codeTopic').options){
+  $('codeTopic').value=opt.value;run('codeRender()');
+  assert(text().includes(opt.textContent));assert(text().includes('2010 ADA Standards'));assert(!text().includes('Edition review pending'));assert(/^https:\/\/www\.access-board\.gov\/ada\/chapter\/ch0[2345]\/$/.test($('codeSource').href));
+  if($('codeCard').children.some(e=>e.tag==='svg'))diagramCount++;
+  adaCount++;
+ }
+}
+assert.equal(adaCount,32);
+pick('Handrails','Height');assert(text().includes('34–38 in'));select('OSHA1910');assert(text().includes('30–38 in'));select('ADA');assert(text().includes('34–38 in'));assert.equal($('codeTopic').selectedOptions[0].textContent,'Height');
+pick('Ramps','Slope and rise');assert(text().includes('1:12')&&text().includes('30 in'));
+pick('Walking surfaces','Grating openings');assert(text().includes('½ in diameter'));
+pick('Stair clearances','Protection below stairs');assert(text().includes('27 in')&&text().includes('80 in'));
+select('IBC');assert.equal($('codeEdition').value,'2021');assert(text().includes('Edition review pending'));
+console.log('PASS',adaCount,'ADA topics with',diagramCount,'schematics, cross-code topic retention, historical edition restoration and source routing');

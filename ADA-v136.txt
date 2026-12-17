@@ -1,0 +1,10 @@
+ASA FabCalc v1.3.6 — 2010 ADA Standards for Accessible Design reference preview
+32 selectable topics, 24 schematic illustrations, focused on stairs, handrails, ramps, walking surfaces, grating, low-overhead protection and doors/gates. ADA selector is fixed to the 2010 Standards; no edition selector. Individual cards link to the relevant U.S. Access Board chapter.
+Federal source verification 2026-12-17:
+https://www.ada.gov/law-and-regs/design-standards/2010-stds/
+https://www.access-board.gov/ada/chapter/ch02/
+https://www.access-board.gov/ada/chapter/ch03/
+https://www.access-board.gov/ada/chapter/ch04/
+https://www.access-board.gov/ada/chapter/ch05/
+This is a selected technical reference, not comprehensive ADA scoping or code-compliance approval. Texas Accessibility Standards and state/local amendments are not included. Check federal Title II/III regulations, scoping, adopted building code, TAS, project conditions and approved drawings. 2010 ADA text is not a substitute for applicable engineering requirements. Advisory child handrail recommendations are labeled as advisory. No separate ADA fixed-ladder criteria are implied.
+Validation: Node mock DOM logic test passed all 32 ADA topics and all 56 OSHA topics, source routing, relevant diagram presence, code switching, and prior edition restoration. CSP hashes, JS syntax, SVG XML and package checksums verified. ADA diagram contact sheet rendered and reviewed in Inkscape; final minor label-placement corrections applied. Chromium executable unavailable, so live browser and actual phone testing remain pending. Existing AISC redistribution caveat unchanged.
