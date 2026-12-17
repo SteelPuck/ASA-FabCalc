@@ -1,4 +1,4 @@
-ASA FabCalc v1.3.2
+ASA FabCalc v1.3.5.1
 Upload index.html, sw.js, manifest.webmanifest and both icons to GitHub root after confirming redistribution rights.
 Shape lookup: factual designations and nominal weights extracted from user-supplied AISC Shapes Database v16.0 (W, C, MC, WT, L, HSS); no full workbook or section properties included. Source: https://www.aisc.org/aisc/publications/steel-construction-manual/shapes-database-v160/ . AISC describes database as available for public use; explicit redistribution permission not confirmed.
 Pipe: NPS 1/2 through 12, Schedule 40/80 nominal plain-end carbon steel weights and dimensions, source https://unitedpipe.com/products/steel-pipe/pipe-size-chart/ . Custom round tubing retained for other sizes. Nominal estimates only; verify actual weights independently for lifting/shipping.
@@ -17,3 +17,7 @@ v1.3.2: Tools > Fabrication QC. Working stair checklist, CNC/manual selection, f
 1.3.3: IBC reference preview; see VALIDATION-v133.txt.
 
 1.3.3.1: IBC diagram presentation only; arrowheads, rail top outlines, sloped and horizontal headroom clearance boundary.
+
+1.3.5: OSHA federal general industry (1910) and construction (1926) reference previews. See OSHA-v135.txt. No new network dependencies.
+
+1.3.5.1: fixed ladders in OSHA 1910 and 1926; see LADDERS-v1351.txt. Supersedes v1.3.5.

@@ -1,0 +1,10 @@
+ASA FabCalc v1.3.5.1 — OSHA fixed ladders
+Supersedes v1.3.5, adds 32 fixed-ladder topics (16 per OSHA standard) for 56 total OSHA topics. The references remain previews, not code compliance or engineered design approval.
+Federal OSHA regulations reviewed 2026-12-17:
+https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.23
+https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.28
+https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.29
+https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1053
+https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.502
+Distinct general industry and construction criteria; no construction cage-only allowance imported into new covered general-industry installations. Elevator pit exceptions are labeled; independently consult applicable elevator code and project requirements. Original schematics not to scale; not every topic requires a diagram. Portable ladders, IBC/NFPA ladder provisions and comprehensive compliance checking are not in scope for this patch.
+Validation: Node mock DOM reference tests passed (all 56 OSHA topics including ladder-specific source links, edition and topic navigation, access gates, pit exceptions and fall protection distinction). All inline script hashes checked independently; JavaScript syntax checks and SVG XML parse passed. Browser/device verification unavailable (Chromium executable missing); check diagrams and usability on a real device prior to team release. Existing AISC redistribution caveat unchanged.
